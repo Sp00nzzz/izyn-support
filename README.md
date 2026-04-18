@@ -4,7 +4,7 @@ A nostalgic novelty app inspired by classic 2009-era iOS experiences like iBeer.
 
 ## Contact
 
-For support, feedback, or bug reports, email: **mike.nguyen@queensu.ca**
+For support, feedback, or bug reports, email: **immikewing@gmail.com**
 
 ## About
 
